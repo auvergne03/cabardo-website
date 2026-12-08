@@ -51,3 +51,13 @@ function updateClock() {
     var dateText = months[now.getMonth()] + " " + now.getDate() + ", " + now.getFullYear();
     document.getElementById("clock").innerHTML = dateText + " | " + hour + ":" + min + ":" + sec;
 }
+
+function showAdvisory() {
+    var box = document.getElementById("advisory");
+    box.innerHTML = "Road advisory: " + advisories[advisoryIndex];
+
+    advisoryIndex++;
+    if (advisoryIndex >= advisories.length) {
+        advisoryIndex = 0;      // go back to the first message
+    }
+}
