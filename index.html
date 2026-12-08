@@ -73,6 +73,8 @@
                     <a href="#" class="card-link">View Road Map &rarr;</a>
                 </article>
 
+
+
                 <article class="card">
                     <h3>Infrastructure Project Dashboard</h3>
                     <p>Monitor ongoing national highways, flood control and public works projects with transparent progress, costs, and timelines.</p>
@@ -80,6 +82,30 @@
                 </article>
             </div>
         </section>
+
+        <section id="feedback" aria-labelledby="feedback-heading">
+            <h2 id="feedback-heading">Send Us Your Feedback</h2>
+            <form name="feedbackForm" onsubmit="return checkForm()">
+                <p>
+                    <label for="fullName">Full name</label>
+                    <input type="text" id="fullName" name="fullName" />
+                    <span id="nameError" class="error" style="display:none;">Please type in your full name.</span>
+                </p>
+                <p>
+                    <label for="email">Email</label>
+                    <input type="text" id="email" name="email" />
+                    <span id="emailError" class="error" style="display:none;">Please enter a valid email address.</span>
+                </p>
+                <p>
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" onkeyup="updateCount()"></textarea>
+                    <span id="charCount" class="char-count">0 / 200</span>
+                    <span id="messageError" class="error" style="display:none;">Please write a message (200 characters or fewer).</span>
+                </p>
+                <input type="submit" value="Send feedback" class="cta-button" />
+            </form>  
+        </section>
+
     </main>
     
     <!-- Footer Section -->
