@@ -61,3 +61,18 @@ function showAdvisory() {
         advisoryIndex = 0;      // go back to the first message
     }
 }
+
+function setupCards() {
+    var cards = document.getElementsByTagName("article");
+
+    // Loop through every card (PDF p.31: for loop)
+    for (var i = 0; i < cards.length; i++) {
+        // Event handlers set through the DOM (PDF p.43)
+        cards[i].onmouseover = cardOver;
+        cards[i].onmouseout = cardOut;
+
+        // Find the link inside this card (PDF p.36: getElementsByTagName on an element)
+        var link = cards[i].getElementsByTagName("a")[0];
+        link.onclick = cardLinkClicked;
+    }
+}
