@@ -83,3 +83,26 @@ function cardOut() {
     this.style.boxShadow = "";
     this.style.marginTop = "";
 }
+
+function cardLinkClicked() {
+    var card = this.parentNode;
+    var title = card.getElementsByTagName("h3")[0].innerHTML;
+    var message;
+
+    switch (title) {
+        case "Procurement Portal":
+            message = "The Procurement Portal is not available in this prototype yet.";
+            break;
+        case "Live Road Advisory Tool":
+            message = "The road map is not available in this prototype yet.";
+            break;
+        case "Infrastructure Project Dashboard":
+            message = "The project dashboard is not available in this prototype yet.";
+            break;
+        default:
+            message = "This page is not available yet.";
+    }
+
+    alert(message);     // popup box (PDF p.24)
+    return false;       // stop the "#" link from jumping to the top of the page
+}
