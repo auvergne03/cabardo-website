@@ -170,3 +170,17 @@ footer p {
 .card {
     transition: box-shadow 0.2s ease, margin-top 0.2s ease;
 }
+
+.text-button {
+    background: none;
+    border: none;
+    padding: 0;
+    color: #002B49;
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.text-button:hover {
+    color: #F2A900;
+}
