@@ -129,3 +129,8 @@ function toggleAbout() {
         button.innerHTML = "Read more";
     }
 }
+
+function updateCount() {
+    var text = document.feedbackForm.message.value;
+    document.getElementById("charCount").innerHTML = text.length + " / " + MAX_MESSAGE;
+}
