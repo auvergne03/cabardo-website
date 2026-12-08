@@ -116,3 +116,16 @@ function ctaClicked() {
     }
     return false;
 }
+
+function toggleAbout() {
+    var more = document.getElementById("aboutMore");
+    var button = document.getElementById("toggleAbout");
+
+    if (more.style.display == "none") {
+        more.style.display = "block";
+        button.innerHTML = "Show less";
+    } else {
+        more.style.display = "none";
+        button.innerHTML = "Read more";
+    }
+}
