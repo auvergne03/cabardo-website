@@ -65,14 +65,21 @@ function showAdvisory() {
 function setupCards() {
     var cards = document.getElementsByTagName("article");
 
-    // Loop through every card (PDF p.31: for loop)
     for (var i = 0; i < cards.length; i++) {
-        // Event handlers set through the DOM (PDF p.43)
         cards[i].onmouseover = cardOver;
         cards[i].onmouseout = cardOut;
 
-        // Find the link inside this card (PDF p.36: getElementsByTagName on an element)
         var link = cards[i].getElementsByTagName("a")[0];
         link.onclick = cardLinkClicked;
     }
+}
+
+function cardOver() {
+    this.style.boxShadow = "0 6px 16px rgba(0, 0, 0, 0.25)";
+    this.style.marginTop = "-4px";
+}
+
+function cardOut() {
+    this.style.boxShadow = "";
+    this.style.marginTop = "";
 }
