@@ -184,3 +184,48 @@ footer p {
 .text-button:hover {
     color: #F2A900;
 }
+
+#feedback {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 32px 24px;
+}
+
+#feedback label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 500;
+    color: #212529;
+}
+
+#feedback input[type="text"],
+#feedback textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    font: inherit;
+    color: #212529;
+    background-color: #FFFFFF;
+    border: 1px solid #D8DFE6;
+    border-radius: 4px;
+}
+
+.error {
+    display: block;
+    margin-top: 4px;
+    color: #b00020;
+    font-size: 0.85rem;
+}
+
+.char-count {
+    display: block;
+    text-align: right;
+    font-size: 0.8rem;
+    color: #212529;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+}
