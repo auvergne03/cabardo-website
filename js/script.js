@@ -105,6 +105,7 @@ function cardLinkClicked() {
 
     alert(message);    
     return false;
+}
 
 function setupButtons() {
     document.getElementById("ctaButton").onclick = ctaClicked;
@@ -167,4 +168,4 @@ function checkForm() {
         return false;
     }
 
-    return false;  
+    return false;
