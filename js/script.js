@@ -134,3 +134,37 @@ function updateCount() {
     var text = document.feedbackForm.message.value;
     document.getElementById("charCount").innerHTML = text.length + " / " + MAX_MESSAGE;
 }
+
+function checkForm() {
+    var valid = true;
+    var name = document.feedbackForm.fullName.value;
+    var email = document.feedbackForm.email.value;
+    var message = document.feedbackForm.message.value;
+
+    document.getElementById("nameError").style.display = "none";
+    document.getElementById("emailError").style.display = "none";
+    document.getElementById("messageError").style.display = "none";
+
+    if (name == "") {
+        document.getElementById("nameError").style.display = "inline";
+        valid = false;
+    }
+
+    if (email.indexOf("@") == -1 || email.indexOf(".") == -1) {
+        document.getElementById("emailError").style.display = "inline";
+        valid = false;
+    }
+
+    if (message == "" || message.length > MAX_MESSAGE) {
+        document.getElementById("messageError").style.display = "inline";
+        valid = false;
+    }
+
+    if (valid) {
+        alert("Thank you, " + name + "! Your feedback was received (prototype only).");
+        document.feedbackForm.reset();
+        updateCount();
+        return false;
+    }
+
+    return false;  
