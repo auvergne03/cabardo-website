@@ -21,3 +21,19 @@ function init() {
 
     console.log("DPWH prototype loaded.");
 }
+
+function showGreeting() {
+    var now = new Date();
+    var hour = now.getHours();
+    var greeting;
+
+    if (hour < 12) {
+        greeting = "Good morning";
+    } else if (hour < 18) {
+        greeting = "Good afternoon";
+    } else {
+        greeting = "Good evening";
+    }
+
+    document.getElementById("greeting").innerHTML = greeting + ", citizen!";
+}
