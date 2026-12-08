@@ -103,6 +103,16 @@ function cardLinkClicked() {
             message = "This page is not available yet.";
     }
 
-    alert(message);     // popup box (PDF p.24)
-    return false;       // stop the "#" link from jumping to the top of the page
+    alert(message);    
+    return false;
+
+function setupButtons() {
+    document.getElementById("ctaButton").onclick = ctaClicked;
+}
+
+function ctaClicked() {
+    if (confirm("Go to the Key Portal Features section?")) {
+        document.location = "#features";
+    }
+    return false;
 }
