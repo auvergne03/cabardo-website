@@ -37,3 +37,17 @@ function showGreeting() {
 
     document.getElementById("greeting").innerHTML = greeting + ", citizen!";
 }
+
+function updateClock() {
+    var now = new Date();
+    var hour = now.getHours();
+    var min = now.getMinutes();
+    var sec = now.getSeconds();
+
+    // Add a leading zero so 9:5:3 shows as 9:05:03
+    if (min < 10) { min = "0" + min; }
+    if (sec < 10) { sec = "0" + sec; }
+
+    var dateText = months[now.getMonth()] + " " + now.getDate() + ", " + now.getFullYear();
+    document.getElementById("clock").innerHTML = dateText + " | " + hour + ":" + min + ":" + sec;
+}
