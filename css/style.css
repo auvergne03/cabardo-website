@@ -151,3 +151,18 @@ footer p {
         grid-template-columns: 1fr;
     }
 }
+
+.info-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 4px 24px;
+    padding: 8px 24px;
+    background-color: #002B49;
+    color: #FFFFFF;
+    font-size: 0.9rem;
+}
+
+.info-bar p {
+    margin: 0;
+}
