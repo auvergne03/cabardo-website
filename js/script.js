@@ -161,11 +161,8 @@ function checkForm() {
         valid = false;
     }
 
-    if (valid) {
-        alert("Thank you, " + name + "! Your feedback was received (prototype only).");
-        document.feedbackForm.reset();
-        updateCount();
-        return false;
+if (valid) {
+        return true;
     }
 
     return false;
